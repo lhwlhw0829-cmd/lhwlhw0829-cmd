@@ -116,7 +116,7 @@ An agent that judges whether you are actually eligible for an opportunity before
 
 ## Research
 
-**"Tests pass" claims vs. execution evidence in AI coding agent pull requests** — KCSE 2027 (Korea Computer Science Conference), Undergraduate Track · 2026
+**"Tests pass" claims vs. execution evidence in AI coding agent pull requests** — Submitted to KCSE 2027 (Korea Conference on Software Engineering), Undergraduate Track · 2026
 
 - Simple random sample of 3,431 closed agent-authored PRs (1,773 repositories) from AIDev v5, measuring the report (PR text), change (test diff), and execution (CI) layers separately
 - "Tests pass" is claimed in 19.8% [18.5, 21.2] of PRs; 15.9% [13.3, 18.8] of claiming PRs show a triple gap (18.7% [13.5, 24.2] after correcting detector misses)
