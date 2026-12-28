@@ -8,6 +8,7 @@ Undergraduate researcher at the **AI Service Lab, Yongin University**, and teach
   <a href="https://web-three-pi-34.vercel.app"><img alt="AgentLens live demo" src="https://img.shields.io/badge/AgentLens-live%20demo-000000?style=flat-square&amp;logo=vercel&amp;logoColor=white"></a>
   <a href="https://www.npmjs.com/package/claude-background-control"><img alt="npm: claude-background-control" src="https://img.shields.io/badge/npm-claude--background--control-CB3837?style=flat-square&amp;logo=npm&amp;logoColor=white"></a>
   <a href="https://github.com/lhwlhw0829-cmd"><img alt="GitHub: lhwlhw0829-cmd" src="https://img.shields.io/badge/GitHub-lhwlhw0829--cmd-181717?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/hye-won-lee-269a78458"><img alt="LinkedIn: Hyewon Lee" src="https://img.shields.io/badge/LinkedIn-Hyewon%20Lee-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white"></a>
 </p>
 
 ## About
