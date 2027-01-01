@@ -59,7 +59,9 @@ Retrieval backend for a paper-analysis service. I own the ingestion pipeline and
 - 10 merged PRs
 
 ### AgentLens — LLM agent observability &amp; regression diff
-[`lhwlhw0829-cmd/agentlens`](https://github.com/lhwlhw0829-cmd/agentlens) · [live demo](https://web-three-pi-34.vercel.app) · `TypeScript` `Next.js` `Python SDK` `Vercel` · MIT
+[![첫선 Verified Debut](https://cheotseon.com/expo/verified/entry-mxs94zg2-645cj.svg)](https://cheotseon.com/expo/cert/CS-R1-E0363?utm_source=creator&utm_medium=cert)
+
+[`lhwlhw0829-cmd/agentlens`](https://github.com/lhwlhw0829-cmd/agentlens) · [live demo](https://web-three-pi-34.vercel.app) · `TypeScript` `Next.js` `Python SDK` `Vercel` · MIT · [첫선 Verified Debut CS-R1-E0363](https://cheotseon.com/expo/cert/CS-R1-E0363)
 
 Instrument an agent with a two-line SDK wrapper and watch every step, tool call, token, and cost in a live dashboard.
 
